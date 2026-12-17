@@ -1,8 +1,8 @@
 <?php
 $host = 'localhost';
-$dbname = 'shanetr1_todo_app';
-$user = 'shanetr1_root';      // Change to your MySQL username
-$pass = 'Navy2615';          // Change to your MySQL password
+$dbname = 'todo_app';
+$user = 'root';      // Change to your MySQL username
+$pass = '';          // Change to your MySQL password
 
 try {
     $dsn = "mysql:host=$host;dbname=$dbname;charset=utf8mb4";
